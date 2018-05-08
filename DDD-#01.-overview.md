@@ -19,6 +19,9 @@
     * 안정적인 데이터 관리위해 객체를 물리적인 기록장치에 보관할 필요.
     * 객체모델과 일치하는 물리적 데이터 저장소는 흔치 않음.. - OODB(X), RDB(X), NoSQL(X)
     * ORM의 필요성 - DDD 객체를 이용한 모델링 뿐만아니라, 객체모델과 데이터 모델간 좋은 매핑도구 필요 (JPA, SpringData)
+    ![image](https://user-images.githubusercontent.com/11022719/39756482-ce22e1e6-5304-11e8-97c1-0e7114e12465.png)
+
+    ![image](https://user-images.githubusercontent.com/11022719/39756510-e8375b8e-5304-11e8-8d46-2e85ba85982d.png)
 
 
 
@@ -53,9 +56,11 @@
     * 응용 계층(Application Layer) : 수행할 작업(비즈니스 로직)을 조정하고 아래에 위치한 도메인 계층에 작업을 위임하는 책임
     * 도메인 계층(Domain Layer) : 도메인 규칙을 표현하고 책임진다. 상태를 제어하며, 저장 관련 기술은 인프라스트럭처에 위임하는 책임 (우리가 공부하고 있는 중요한 영역)
     * 인프라스트럭처 계층 : 상위 계층을 지원하는 기술적 기능을 제공한다. (메시지 전송, 영속화, View)
+    ![image](https://user-images.githubusercontent.com/11022719/39756519-ef9249f2-5304-11e8-9c89-4cb1291d5d5a.png)
 
 
 ## 모델 주도 설계를 위한 블록
+![image](https://user-images.githubusercontent.com/11022719/39756522-f48fdaa0-5304-11e8-9947-1cfa5695d96a.png)
 
 ### 소프트웨어 표현 모델
 - Entity
@@ -89,6 +94,7 @@ Entity가 처리 할 수 없는 비즈니스 로직 처리
     * 경계 바깥에 객체(또 다른 경계안에 루트 객체)는 루트만 참조할 수 있고, 경계 안에 객체를 접근하기 위해서는 루트를 통해서만 접근 가능하다.
     * 루트는 전역 식별성을 가지며, 경계 안에 객체는 지역 식별성을 갖는다.
     * Entity와 Value Object를 Aggregate로 모으고 각각에 대해 경계를 정의하라. 한 Entity를 골라 Aggregate의 루트로 만들고 Aggregate 경계 내부의 객체에 대해서는 루트를 거쳐 접근할 수 있게 하라. Aggregate 밖의 객체는 루트만 참조할 수 있게 하라. 내부 구성요소에 대한 일시적인 참조는 단일 연산에서만 사용할 목적에 한해 외부로 전달될 수 있다. 루트를 경유하지 않고 Aggregate의 내부를 변경할 수 없다. 이런 식으로 Aggregate의 각 요소를 배치하면 Aggregate 안의 객체와 전체로서의 Aggregate의 상태를 변경할 때 모든 불변식을 효과적으로 이행할 수 있다.
+    ![image](https://user-images.githubusercontent.com/11022719/39756532-fdc439e0-5304-11e8-8fb0-4780414c9d97.png)
 
 - Factory - 도메인 객체 생성과 Aggregate에 Root캡슐화 + 불변식 확보. 복잡한 객체 생성의 책임을 갖는다.
     * Aggregate를 생성하는 일이 복잡해지거나 내부 구조를 많이 드러내는 경우 사용한다.
