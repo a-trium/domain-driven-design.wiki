@@ -1,6 +1,7 @@
 Welcome to the domain-driven-design wiki!
-
-### 참고자료
+### Go 참고자료
+- choose web framework : https://github.com/mingrammer/go-web-framework-stars
+### DDD 참고자료
 - 도메인주도설계 책 : http://www.moreagile.net/search/label/DDD
 - 조영호
     * https://www.slideshare.net/baejjae93/ss-27536729
