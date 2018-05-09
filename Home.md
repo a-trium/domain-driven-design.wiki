@@ -8,7 +8,8 @@ Welcome to the domain-driven-design wiki!
     * DDD구현기초 : http://www.slideshare.net/madvirus/ddd-final
     * 강의 : https://www.youtube.com/watch?v=N3NSISzolSw&list=PLn0dGEB80JNQ5FXJDQ_HPi18rOQaHJee_
     * 자료 : http://www.slideshare.net/madvirus/ddd-start-ksug
-- 박성철 | DDD : http://www.slideshare.net/gyumee/ddd-10067384
+- 박성철
+    * http://www.slideshare.net/gyumee/ddd-10067384
 - Event Sourcing & CQRS
     * DDD start 10.Event http://www.slideshare.net/sunggonSong/ddd-start-10
     * http://blog.aliencube.org/ko/2015/11/12/building-applications-on-cloud-with-event-sourcing-pattern-and-cqrs-pattern/
